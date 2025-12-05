@@ -1,0 +1,11 @@
+- [x] Perbaiki action form tambah tong di admin.blade.php ke route('tambah.tong.post')
+- [x] Tambahkan metode edit, update, destroy di AdminController.php
+- [x] Tambahkan route untuk edit, update, delete tong di routes/web.php
+- [x] Buat view edit_tong.blade.php
+- [x] Update link Edit dan Hapus di tabel admin.blade.php
+- [x] Buat migration pengguna_container table
+- [x] Buat model PenggunaContainer dengan relasi
+- [x] Update model Pengguna dan Container dengan relasi many-to-many
+- [x] Tambahkan metode penugasan, getPenggunaByKecamatan, getTongByKecamatan, storePenugasan di AdminController
+- [x] Tambahkan route untuk penugasan
+- [x] Update view penugasan.blade.php dengan form dan tabel
